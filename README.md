@@ -6,3 +6,5 @@ Ce projet est un exercice pratique pour apprendre Git et le version control.
 - Comprendre le staging
 - Écrire de bons messages de commit
 - Travailler avec GitHub
+
+-> Travail en cours - pas encore terminé
