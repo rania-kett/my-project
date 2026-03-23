@@ -1,4 +1,4 @@
-# Mon Projet - version MAIN
+# Mon Projet - version finale résolue
 ## Description
 Ce projet est un exercice pratique pour apprendre Git et le version control.
 
