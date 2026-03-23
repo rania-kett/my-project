@@ -1,4 +1,4 @@
-# Mon Projet - version conflict
+# Mon Projet - version CONFLICT
 ## Description
 Ce projet est un exercice pratique pour apprendre Git et le version control.
 
